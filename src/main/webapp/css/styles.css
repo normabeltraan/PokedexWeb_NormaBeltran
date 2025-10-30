@@ -1,0 +1,171 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 29 oct 2025, 20:28:46
+    Author     : norma
+*/
+
+:root{
+    --bg-color-azul: #678795;
+    --bg-color-azul-marino: #23354B;
+    --bg-color-rosa: #D7B9AB;
+    --bg-color-rosa-fuerte: #AD5058;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--bg-color-azul-marino);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1 {
+    color: var(--bg-color-rosa);
+    background-color: var(--bg-color-rosa-fuerte);
+    margin: 20px auto; 
+    border-radius: 30px; 
+    padding: 10px 20px; 
+    font-size: 1.5em; 
+    text-align: center;
+}
+
+form {
+    background-color: var(--bg-color-azul);
+    padding: 20px;
+    border-radius: 15px; 
+    width: 90%; 
+    max-width: 400px; 
+    display: flex;
+    flex-direction: column;
+    margin: 15px auto;
+    align-items: center;
+    font-size: 15px; 
+}
+
+form label {
+    color: var(--bg-color-azul-marino);
+    display: block;
+    text-align: left;
+    margin-top: 8px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="number"] {
+    width: 90%; 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border-radius: 15px;
+    border: 1px solid var(--bg-color-azul-marino);
+}
+
+input[type="submit"] {
+    width: 90%; 
+    background-color: var(--bg-color-rosa-fuerte);
+    color: var(--bg-color-rosa);
+    padding: 10px 15px; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.2s ease;
+    margin-top: 10px
+}
+input[type="submit"]:hover {
+    background-color: var(--bg-color-rosa);
+    color: var(--bg-color-rosa-fuerte);
+}
+
+table {
+    width: 90%; 
+    border-collapse: collapse;
+    margin: 15px auto;
+    border-radius: 10px; 
+    overflow: hidden;
+    font-size: 15px; 
+}
+
+th, td {
+    padding: 10px; 
+    text-align: center;
+}
+
+thead tr {
+    background-color: var(--bg-color-azul);
+    color: var(--bg-color-azul-marino);
+}
+
+tbody tr {
+    background-color: var(--bg-color-rosa-fuerte);
+    border: 1px solid var(--bg-color-azul-marino); 
+}
+
+tbody tr:hover {
+    background-color: var(--bg-color-rosa);
+}
+
+img {
+    width: 50px; 
+    height: auto;
+    border: 2px solid var(--bg-color-rosa);
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (min-width: 770px) {
+    
+    h1 {
+        margin: 30px auto;
+        border-radius: 40px;
+        padding: 20px 40px;
+        font-size: 2em;
+    }
+
+    form {
+        padding: 30px;
+        border-radius: 20px;
+        width: 100%;
+        max-width: 500px;
+        margin: 20px auto;
+        font-size: 20px;
+    }
+    
+    input[type="text"], input[type="number"] {
+        width: 80%; 
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 20px;
+    }
+
+    input[type="submit"] {
+        width: 80%; 
+        padding: 12px 20px;
+        margin-top: 15px
+    }
+
+    table {
+        width: 80%;
+        margin: 25px auto;
+        border-radius: 20px;
+        font-size: 20px
+    }
+
+    th, td {
+        padding: 15px;
+    }
+    
+    tbody tr {
+        border: 2px solid var(--bg-color-azul-marino);
+    }
+
+    img {
+        width: 100px; 
+    }
+}

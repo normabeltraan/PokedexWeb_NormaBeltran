@@ -1,0 +1,4 @@
+com\pokedexweb_normabeltran\resources\JakartaEE8Resource.class
+dominio\Pokemon.class
+com\pokedexweb_normabeltran\JakartaRestConfiguration.class
+servlets\AgregarPokemon.class
